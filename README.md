@@ -1,7 +1,7 @@
-# Kauan Henrique Bertalha — Portfólio
+# Kauan Henrique Bertalha · Portfólio
 
 Portfólio pessoal responsivo e **bilíngue (PT/EN)** de um engenheiro de software back-end,
-feito com **HTML, CSS e JavaScript puro** — sem build, sem dependências, deploy direto no GitHub Pages.
+feito com **HTML, CSS e JavaScript puro**: sem build, sem dependências, deploy direto no GitHub Pages.
 
 🔗 **Live:** _(ative o GitHub Pages nas configurações do repositório)_
 
@@ -9,13 +9,13 @@ feito com **HTML, CSS e JavaScript puro** — sem build, sem dependências, depl
 
 ## ✨ Destaques
 
-- **Single-page bilíngue** — troca de idioma sem duplicar HTML, via dicionário i18n em `script.js`
+- **Single-page bilíngue**: troca de idioma sem duplicar HTML, via dicionário i18n em `script.js`
 - **Dark / Light mode** persistido em `localStorage` (respeita a preferência do sistema no 1º acesso)
 - **Idioma persistido** e detecção automática pelo navegador
-- **Cases reais** — Velo (SaaS full-stack), Khrawk Labs, PowerTrain e outros
-- **SEO + social preview** — meta description e Open Graph tags
-- **Acessibilidade** — skip link, `aria-label`, HTML semântico, `prefers-reduced-motion`
-- **Performance** — foto de perfil otimizada (~25 KB), fontes com `preconnect`
+- **Cases reais**: Velo (SaaS full-stack), Khrawk Labs, PowerTrain e outros
+- **SEO + social preview**: meta description e Open Graph tags
+- **Acessibilidade**: skip link, `aria-label`, HTML semântico, `prefers-reduced-motion`
+- **Performance**: foto de perfil otimizada (~25 KB), fontes com `preconnect`
 - **Animações sutis** de scroll com `IntersectionObserver`
 
 ---
@@ -47,7 +47,7 @@ Adicionar um novo texto = adicionar o `data-i18n` no HTML e a chave nos **dois**
 
 1. `Settings → Pages`
 2. Source: branch `main`, pasta `/root`
-3. Salvar — o site fica disponível em `https://berkhz.github.io/MyPortfolio/`
+3. Salvar: o site fica disponível em `https://berkhz.github.io/MyPortfolio/`
 
 ---
 
