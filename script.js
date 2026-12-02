@@ -35,6 +35,8 @@ const I18N = {
     'proj.veloDesc': 'Plataforma SaaS multi-tenant para gestão de oficinas mecânicas: ordens de serviço, financeiro, controle de caixa, emissão de NFS-e e integração de pagamentos. Arquitetura de produção com deploy automatizado.',
     'proj.khrawkTag': 'Produto próprio',
     'proj.khrawkDesc': 'Minha empresa de tecnologia: vitrine e base para os produtos que desenvolvo.',
+    'proj.sosTag': 'App mobile',
+    'proj.sosDesc': 'App de emergência para Maringá: ligação rápida para serviços de emergência, alerta de tempestade calculado a partir de imagens de radar, alertas oficiais do INMET e SOS por SMS com localização. Funciona sem internet.',
     'proj.live': 'Site ↗',
     'proj.more': 'Ver todos os repositórios no GitHub ↗',
 
@@ -84,6 +86,8 @@ const I18N = {
     'proj.veloDesc': 'Multi-tenant SaaS platform for auto-repair shop management: service orders, finance, cash control, electronic invoicing (NFS-e) and payment integration. Production architecture with automated deployment.',
     'proj.khrawkTag': 'Own product',
     'proj.khrawkDesc': 'My technology company: showcase and foundation for the products I build.',
+    'proj.sosTag': 'Mobile app',
+    'proj.sosDesc': 'Emergency app for Maringá, Brazil: one-tap emergency calls, storm warnings computed from radar imagery, official weather alerts and SMS SOS with location. Works offline.',
     'proj.live': 'Live ↗',
     'proj.more': 'See all repositories on GitHub ↗',
 
